@@ -1,0 +1,7 @@
+You may have heard the recent string of news stories about law enforcement solving cold case crimes with genetic information. Criminals were caught by matching DNA samples collected from crime scenes with distant relatives that have submitted a DNA sample to genealogy websites. Police officers have managed to identify rapists, serial killers, and other violent offenders through their family members who willingly submitted their genetic information to a DNA database, most often for genealogy purposes. 
+
+Arguably one of the highest profile cases included the use of the GEDmatch database, which allowed the FBI to identify Joseph James DeAngelo, Jr. as the infamous Golden State Killer after decades of the case being unsolved in Sacramento, California. 
+
+DNA profiles contain extremely personal data, and although catching criminals is important, some people are wondering, is it safe to upload DNA to sites like GEDmatch? What is the site policy for uploading your raw data to GEDmatch? Is it safe to use sites like GEDmatch, Genomelink, or WeGene? In this blog post, we will explore privacy concerns and the options available to keep your DNA data protected if you use GEDmatch. 
+
+[Click the link to learn more](https://blog.genomelink.io/posts/how-safe-is-gedmatch).
